@@ -1,0 +1,50 @@
+[
+  {
+    "name": "JS syntax checks already pass under node --check",
+    "ok": true
+  },
+  {
+    "name": "newRun sets v14.4.1 version and maps",
+    "ok": true
+  },
+  {
+    "name": "roster = 36 heroes / 9 elements x4",
+    "ok": true
+  },
+  {
+    "name": "hero assets exist",
+    "ok": true
+  },
+  {
+    "name": "Adventure keeps early recruit and gets power node",
+    "ok": true
+  },
+  {
+    "name": "Ley Argentum gets early recruit and power node",
+    "ok": true
+  },
+  {
+    "name": "recruit offer is locked on same node",
+    "ok": true
+  },
+  {
+    "name": "power node upgrades selected hero",
+    "ok": true
+  },
+  {
+    "name": "Ley Argentum cleanup removes dead into graveyard",
+    "ok": true
+  },
+  {
+    "name": "Bag healAll works and consumes item",
+    "ok": true
+  },
+  {
+    "name": "Bag equipment can equip",
+    "ok": true
+  },
+  {
+    "name": "Future rewards do not include obsolete revive scroll",
+    "ok": true
+  }
+]

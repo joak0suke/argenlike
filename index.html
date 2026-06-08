@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ArgenLike — el Roguelike de Argentum Online</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <section id="title-screen" class="title-screen active">
+      <div class="landing-shell simple-landing">
+        <div class="logo">ARGENLIKE<br><span>el Roguelike de Argentum Online</span></div>
+        <p class="subtitle">Recluta tu compañía, atraviesa el mapa y sobrevive a la Ley de Argentum.</p>
+
+        <div class="mode-cards">
+          <button id="btn-adventure" class="mode-card">
+            <b>Modo Aventura</b>
+            <span>Una run más amable para probar builds y aprender el juego.</span>
+          </button>
+          <button id="btn-argentum" class="mode-card danger">
+            <b>Ley de Argentum</b>
+            <span>Más difícil, con muerte con peso y fantasmas buscando sacerdote.</span>
+          </button>
+        </div>
+
+        <div class="title-actions">
+          <button id="btn-codex" class="secondary">Codex de héroes</button>
+          <button id="btn-continue" class="secondary hidden">Continuar run guardada</button>
+        </div>
+
+        <p class="tiny">Elige un héroe inicial y empieza la aventura.</p>
+      </div>
+    </section>
+
+    <section id="game-screen" class="game-screen">
+      <header class="topbar">
+        <div>
+          <div id="city-label" class="city-label">Nix</div>
+          <div id="run-label" class="run-label">Run</div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-team" class="mini-btn">Equipo</button>
+          
+          <button id="btn-save-exit" class="mini-btn">Guardar</button>
+        </div>
+      </header>
+
+      <main class="layout">
+        <aside class="side-panel party-panel">
+          <div class="side-title">PARTY</div>
+          <div id="party-list" class="party-list"></div>
+        </aside>
+
+        <section class="map-panel">
+          <div id="synergy-bar" class="synergy-bar"></div>
+          <div id="map-wrap" class="map-wrap"></div>
+          <div id="last-event" class="last-event">El camino espera.</div>
+        </section>
+
+        <aside class="side-panel bag-panel">
+          <div class="side-title">BAG</div>
+          <div id="bag-list" class="bag-list"></div>
+          <div class="gold-box"><span>🟡</span><b id="gold-label">0</b></div>
+        </aside>
+      </main>
+    </section>
+  </div>
+
+  <div id="modal-root" class="modal-root hidden"></div>
+
+  <div id="battle-overlay" class="battle-overlay hidden">
+    <div class="battle-card">
+      <div class="battle-head">
+        <div>
+          <h2 id="battle-title">Combate</h2>
+          <p id="battle-subtitle">La compañía se prepara.</p>
+        </div>
+        <div class="speed-box">
+          <button id="speed-normal" class="mini-btn active">1x</button>
+          <button id="speed-fast" class="mini-btn">2x</button>
+          <button id="speed-skip" class="mini-btn">Auto</button>
+        </div>
+      </div>
+      <div class="battle-field">
+        <div>
+          <div class="battle-side-title">Compañía</div>
+          <div id="battle-party" class="battle-grid party-side"></div>
+        </div>
+        <div>
+          <div class="battle-side-title enemy-title">Enemigos</div>
+          <div id="battle-enemies" class="battle-grid enemy-side"></div>
+        </div>
+      </div>
+      <div id="narrator" class="narrator hidden"></div>
+      <div id="battle-status" class="battle-status">El combate empieza...</div>
+      <button id="battle-continue" class="primary hidden">Continuar</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/battle.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

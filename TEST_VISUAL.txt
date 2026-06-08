@@ -1,0 +1,4 @@
+Abrir index.html y comprobar en run nueva:
+1) El título debe decir ARGENLIKE v5.7
+2) El lateral izquierdo debe enseñar caras/cascos/gorros grandes, no cuerpos pequeños.
+3) La clave de guardado es argentum_rogue_v57_save

@@ -1,0 +1,5708 @@
+{
+  "normal": {
+    "adventure": {
+      "mjolinir": {
+        "runs": 200,
+        "wins": 23,
+        "winRate": 11.5,
+        "avgPartyAliveOnWin": 6,
+        "avgLevelOnWin": 44.3,
+        "minFinalLevelOnWin": 9,
+        "maxFinalLevelOnWin": 82,
+        "avgPowerOnWin": 1.53,
+        "avgGraveyardOnWin": 0,
+        "avgReplacements": 3.25,
+        "avgRecruitsTaken": 5,
+        "avgRecruitOfferLevelMinusParty": -0.82,
+        "maxRecruitOfferOverParty": 3.7,
+        "cityCounts": {
+          "3": 19,
+          "4": 39,
+          "5": 8,
+          "6": 134
+        },
+        "avgVisits": {
+          "battle": 6.71,
+          "elite": 4,
+          "boss": 6.23,
+          "recruit": 7.69,
+          "power": 3.98,
+          "rest": 1.15,
+          "item": 7.53,
+          "event": 0.28
+        },
+        "topFinalNames": [
+          [
+            "Terraske",
+            23
+          ],
+          [
+            "Aeliat",
+            10
+          ],
+          [
+            "Durgan",
+            10
+          ],
+          [
+            "Ariana",
+            8
+          ],
+          [
+            "Ignus",
+            7
+          ],
+          [
+            "Gorn",
+            6
+          ],
+          [
+            "Brom",
+            6
+          ],
+          [
+            "Ölwe",
+            5
+          ]
+        ],
+        "topRoles": [
+          [
+            "Tanque",
+            55
+          ],
+          [
+            "Mago",
+            26
+          ],
+          [
+            "Luchador",
+            19
+          ],
+          [
+            "Asesino",
+            15
+          ],
+          [
+            "Sanador",
+            10
+          ],
+          [
+            "Arquero",
+            9
+          ],
+          [
+            "Soporte",
+            4
+          ]
+        ],
+        "topAffinities": [
+          [
+            "Rayo",
+            36
+          ],
+          [
+            "Tierra",
+            22
+          ],
+          [
+            "Fuego",
+            20
+          ],
+          [
+            "Sombra",
+            14
+          ],
+          [
+            "Natura",
+            14
+          ],
+          [
+            "Luz",
+            13
+          ],
+          [
+            "Veneno",
+            9
+          ],
+          [
+            "Arcano",
+            5
+          ]
+        ],
+        "sampleWins": [
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 46.5,
+            "minLevel": 37,
+            "maxLevel": 70,
+            "avgPower": 1.5,
+            "finalNames": [
+              "Terraske",
+              "Mirel",
+              "Aeliat",
+              "Seraphine",
+              "Durgan",
+              "Nyx"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Mago",
+              "Tanque",
+              "Sanador",
+              "Tanque",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Veneno",
+              "Luz",
+              "Luz",
+              "Tierra",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 6,
+              "item": 7,
+              "rest": 2,
+              "battle": 9,
+              "elite": 7,
+              "boss": 7,
+              "power": 4
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Drez",
+                    "Skarn",
+                    "Vexa"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 10,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Mordain",
+                    "Tara",
+                    "Aeliat"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 13,
+                  "partyMax": 17,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Freya",
+                    "Lyria",
+                    "Selka"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14.3,
+                  "partyMax": 22,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Vera",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 21.8,
+                  "partyMax": 32,
+                  "levels": [
+                    21,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Myr",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 24.2,
+                  "partyMax": 37,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Gorn",
+                    "Celes"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 32.2,
+                  "partyMax": 49,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Oran",
+                    "Mirel",
+                    "Drez"
+                  ]
+                }
+              ],
+              "replacements": 2,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 40.666666666666664,
+            "minLevel": 15,
+            "maxLevel": 76,
+            "avgPower": 1.3333333333333333,
+            "finalNames": [
+              "Terraske",
+              "Ölwe",
+              "Ariana",
+              "Lethar",
+              "Selka",
+              "Skarn"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Mago",
+              "Sanador",
+              "Arquero",
+              "Mago",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Rayo",
+              "Natura",
+              "Natura",
+              "Fuego",
+              "Veneno"
+            ],
+            "visits": {
+              "recruit": 10,
+              "battle": 7,
+              "elite": 3,
+              "boss": 7,
+              "power": 3,
+              "item": 11,
+              "event": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Oran",
+                    "Lethar",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Tara",
+                    "Gorn"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 6.7,
+                  "partyMax": 10,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Torvald",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.3,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Vera",
+                    "Myr",
+                    "Ragnar"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Vexa",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 16.8,
+                  "partyMax": 28,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Gorn",
+                    "Ölwe"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20,
+                  "partyMax": 34,
+                  "levels": [
+                    20,
+                    22,
+                    20
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Ölwe",
+                    "Aeliat"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 24.3,
+                  "partyMax": 38,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Lethar",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 31,
+                  "partyMax": 51,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Vera",
+                    "Selka",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 32,
+                  "partyMax": 58,
+                  "levels": [
+                    35,
+                    32,
+                    35
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Ragnar",
+                    "Skarn"
+                  ]
+                }
+              ],
+              "replacements": 5,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 47.333333333333336,
+            "minLevel": 31,
+            "maxLevel": 74,
+            "avgPower": 1.1666666666666667,
+            "finalNames": [
+              "Terraske",
+              "Aeliat",
+              "Gorn",
+              "Brom",
+              "Torvald",
+              "Durgan"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Tanque",
+              "Luchador",
+              "Tanque",
+              "Tanque",
+              "Tanque"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Luz",
+              "Tierra",
+              "Tierra",
+              "Rayo",
+              "Tierra"
+            ],
+            "visits": {
+              "recruit": 9,
+              "battle": 11,
+              "item": 5,
+              "elite": 6,
+              "boss": 7,
+              "power": 4
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Selka",
+                    "Celes",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 5,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Gorn",
+                    "Kael"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9.3,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Brom",
+                    "Myr",
+                    "Lethar"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.8,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Myr",
+                    "Varrek",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 12.4,
+                  "partyMax": 19,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Salk",
+                    "Yenna"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 18.5,
+                  "partyMax": 26,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Celes",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 29.8,
+                  "partyMax": 46,
+                  "levels": [
+                    29,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Hrod",
+                    "Aeliat"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 36.8,
+                  "partyMax": 60,
+                  "levels": [
+                    37,
+                    40,
+                    38
+                  ],
+                  "names": [
+                    "Salk",
+                    "Torvald",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 39.6,
+                  "partyMax": 60,
+                  "levels": [
+                    41,
+                    39,
+                    41
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Ariana",
+                    "Durgan"
+                  ]
+                }
+              ],
+              "replacements": 3,
+              "recruitsTaken": 5,
+              "skippedFull": 1
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 48,
+            "minLevel": 38,
+            "maxLevel": 67,
+            "avgPower": 1.8333333333333333,
+            "finalNames": [
+              "Terraske",
+              "Skarn",
+              "Brom",
+              "Vera",
+              "Brakka",
+              "Salk"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Asesino",
+              "Tanque",
+              "Arquero",
+              "Luchador",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Veneno",
+              "Tierra",
+              "Rayo",
+              "Fuego",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 8,
+              "item": 6,
+              "power": 7,
+              "boss": 7,
+              "elite": 8,
+              "battle": 6
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Vera",
+                    "Ragnar",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Vexa",
+                    "Brom"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3.7,
+                  "partyMax": 5,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Oran",
+                    "Vera",
+                    "Vexa"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 6.3,
+                  "partyMax": 8,
+                  "levels": [
+                    7,
+                    5,
+                    7
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Kael",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 6.4,
+                  "partyMax": 8,
+                  "levels": [
+                    7,
+                    5,
+                    5
+                  ],
+                  "names": [
+                    "Salk",
+                    "Eir",
+                    "Nyx"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.5,
+                  "partyMax": 10,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Selka",
+                    "Lethar",
+                    "Varrek"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 31.2,
+                  "partyMax": 43,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Eir",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 40.4,
+                  "partyMax": 57,
+                  "levels": [
+                    41,
+                    41,
+                    41
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Seraphine",
+                    "Brakka"
+                  ]
+                }
+              ],
+              "replacements": 2,
+              "recruitsTaken": 5,
+              "skippedFull": 1
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 44.666666666666664,
+            "minLevel": 38,
+            "maxLevel": 65,
+            "avgPower": 1.6666666666666667,
+            "finalNames": [
+              "Terraske",
+              "Zael",
+              "Varrek",
+              "Ignus",
+              "Brakka",
+              "Nyx"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Soporte",
+              "Luchador",
+              "Mago",
+              "Luchador",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Arcano",
+              "Sombra",
+              "Fuego",
+              "Fuego",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 5,
+              "item": 10,
+              "boss": 7,
+              "power": 6,
+              "rest": 2,
+              "elite": 6,
+              "battle": 6
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Ariana",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 4.5,
+                  "partyMax": 7,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Nyx",
+                    "Varrek"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 4.7,
+                  "partyMax": 10,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Mirel",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 6.8,
+                  "partyMax": 15,
+                  "levels": [
+                    6,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Hrod",
+                    "Brakka",
+                    "Brom"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 6.8,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    6,
+                    7
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Myr",
+                    "Nyx"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 33.8,
+                  "partyMax": 49,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Ignus",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 36,
+                  "partyMax": 53,
+                  "levels": [
+                    39,
+                    35,
+                    38
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Vexa",
+                    "Zael"
+                  ]
+                }
+              ],
+              "replacements": 2,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          }
+        ]
+      },
+      "aelion": {
+        "runs": 200,
+        "wins": 67,
+        "winRate": 33.5,
+        "avgPartyAliveOnWin": 6,
+        "avgLevelOnWin": 42.6,
+        "minFinalLevelOnWin": 8,
+        "maxFinalLevelOnWin": 85,
+        "avgPowerOnWin": 1.61,
+        "avgGraveyardOnWin": 0,
+        "avgReplacements": 3,
+        "avgRecruitsTaken": 5,
+        "avgRecruitOfferLevelMinusParty": -0.77,
+        "maxRecruitOfferOverParty": 3.7,
+        "cityCounts": {
+          "3": 12,
+          "4": 24,
+          "5": 4,
+          "6": 160
+        },
+        "avgVisits": {
+          "battle": 7.21,
+          "elite": 4.36,
+          "boss": 6.54,
+          "recruit": 7.66,
+          "power": 4.17,
+          "rest": 1,
+          "item": 8.14,
+          "event": 0.21
+        },
+        "topFinalNames": [
+          [
+            "Ölwe",
+            61
+          ],
+          [
+            "Terraske",
+            30
+          ],
+          [
+            "Aeliat",
+            25
+          ],
+          [
+            "Brakka",
+            25
+          ],
+          [
+            "Ariana",
+            20
+          ],
+          [
+            "Brom",
+            18
+          ],
+          [
+            "Nyx",
+            17
+          ],
+          [
+            "Ragnar",
+            17
+          ]
+        ],
+        "topRoles": [
+          [
+            "Tanque",
+            105
+          ],
+          [
+            "Mago",
+            97
+          ],
+          [
+            "Luchador",
+            73
+          ],
+          [
+            "Asesino",
+            45
+          ],
+          [
+            "Sanador",
+            40
+          ],
+          [
+            "Arquero",
+            28
+          ],
+          [
+            "Soporte",
+            14
+          ]
+        ],
+        "topAffinities": [
+          [
+            "Rayo",
+            117
+          ],
+          [
+            "Fuego",
+            59
+          ],
+          [
+            "Sombra",
+            56
+          ],
+          [
+            "Luz",
+            50
+          ],
+          [
+            "Tierra",
+            43
+          ],
+          [
+            "Natura",
+            37
+          ],
+          [
+            "Arcano",
+            14
+          ],
+          [
+            "Veneno",
+            14
+          ]
+        ],
+        "sampleWins": [
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 44.666666666666664,
+            "minLevel": 19,
+            "maxLevel": 81,
+            "avgPower": 1.3333333333333333,
+            "finalNames": [
+              "Ölwe",
+              "Ariana",
+              "Durgan",
+              "Oran",
+              "Terraske",
+              "Vera"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Sanador",
+              "Tanque",
+              "Asesino",
+              "Tanque",
+              "Arquero"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Natura",
+              "Tierra",
+              "Sombra",
+              "Rayo",
+              "Rayo"
+            ],
+            "visits": {
+              "recruit": 8,
+              "power": 3,
+              "battle": 10,
+              "event": 1,
+              "boss": 7,
+              "item": 6,
+              "rest": 1,
+              "elite": 6
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Ariana",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 5,
+                  "partyMax": 6,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Freya",
+                    "Selka",
+                    "Seraphine"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 7,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    6,
+                    7
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Myr",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9.8,
+                  "partyMax": 16,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Lethar",
+                    "Terraske",
+                    "Tara"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 11.8,
+                  "partyMax": 21,
+                  "levels": [
+                    14,
+                    14,
+                    12
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Zael",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20.3,
+                  "partyMax": 36,
+                  "levels": [
+                    19,
+                    19,
+                    19
+                  ],
+                  "names": [
+                    "Kael",
+                    "Zael",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 29.6,
+                  "partyMax": 46,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Yenna",
+                    "Durgan",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 35,
+                  "partyMax": 51,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Celes",
+                    "Lyria",
+                    "Oran"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 37.6,
+                  "partyMax": 55,
+                  "levels": [
+                    40,
+                    40,
+                    40
+                  ],
+                  "names": [
+                    "Vera",
+                    "Freya",
+                    "Lyria"
+                  ]
+                }
+              ],
+              "replacements": 4,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 45.833333333333336,
+            "minLevel": 33,
+            "maxLevel": 72,
+            "avgPower": 1.3333333333333333,
+            "finalNames": [
+              "Ölwe",
+              "Aeliat",
+              "Brakka",
+              "Terraske",
+              "Brom",
+              "Gorn"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Tanque",
+              "Luchador",
+              "Tanque",
+              "Tanque",
+              "Luchador"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Luz",
+              "Fuego",
+              "Rayo",
+              "Tierra",
+              "Tierra"
+            ],
+            "visits": {
+              "recruit": 7,
+              "item": 8,
+              "battle": 9,
+              "boss": 7,
+              "rest": 2,
+              "elite": 6,
+              "power": 3
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Gorn",
+                    "Aeliat",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 7,
+                  "partyMax": 11,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Hrod",
+                    "Torvald"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.3,
+                  "partyMax": 14,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Mordain",
+                    "Celes",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Celes",
+                    "Freya",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14.6,
+                  "partyMax": 21,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Gorn",
+                    "Yenna",
+                    "Vexa"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 16,
+                  "partyMax": 25,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Drez",
+                    "Salk",
+                    "Brakka"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 25.2,
+                  "partyMax": 39,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Tara",
+                    "Lethar",
+                    "Brom"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 33.8,
+                  "partyMax": 48,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Myr",
+                    "Zael",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 40.2,
+                  "partyMax": 56,
+                  "levels": [
+                    41,
+                    39,
+                    41
+                  ],
+                  "names": [
+                    "Kael",
+                    "Terraske",
+                    "Drez"
+                  ]
+                }
+              ],
+              "replacements": 4,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 46,
+            "minLevel": 36,
+            "maxLevel": 76,
+            "avgPower": 1.3333333333333333,
+            "finalNames": [
+              "Ölwe",
+              "Myr",
+              "Terraske",
+              "Brakka",
+              "Lucien",
+              "Lethar"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Soporte",
+              "Tanque",
+              "Luchador",
+              "Sanador",
+              "Arquero"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Natura",
+              "Rayo",
+              "Fuego",
+              "Luz",
+              "Natura"
+            ],
+            "visits": {
+              "recruit": 8,
+              "battle": 5,
+              "event": 1,
+              "item": 12,
+              "boss": 7,
+              "elite": 5,
+              "power": 4
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Eir",
+                    "Aeliat",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 5,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Ragnar",
+                    "Lethar",
+                    "Seraphine"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 7.3,
+                  "partyMax": 13,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Brom",
+                    "Varrek"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 17.8,
+                  "partyMax": 28,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Hrod",
+                    "Selka",
+                    "Vexa"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 21.6,
+                  "partyMax": 35,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Drez",
+                    "Lethar",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 23.2,
+                  "partyMax": 39,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Ignus",
+                    "Terraske",
+                    "Mirel"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 31.4,
+                  "partyMax": 48,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Zael",
+                    "Myr"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 37,
+                  "partyMax": 62,
+                  "levels": [
+                    40,
+                    39,
+                    38
+                  ],
+                  "names": [
+                    "Drez",
+                    "Lucien",
+                    "Brom"
+                  ]
+                }
+              ],
+              "replacements": 3,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 46.333333333333336,
+            "minLevel": 31,
+            "maxLevel": 75,
+            "avgPower": 1.3333333333333333,
+            "finalNames": [
+              "Ölwe",
+              "Nyx",
+              "Varrek",
+              "Myr",
+              "Terraske",
+              "Salk"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Asesino",
+              "Luchador",
+              "Soporte",
+              "Tanque",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Sombra",
+              "Sombra",
+              "Natura",
+              "Rayo",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 7,
+              "elite": 5,
+              "item": 8,
+              "rest": 2,
+              "boss": 7,
+              "battle": 9,
+              "power": 4
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Oran",
+                    "Nyx",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Zael",
+                    "Ariana",
+                    "Celes"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 6.7,
+                  "partyMax": 10,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Selka",
+                    "Runa",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.5,
+                  "partyMax": 13,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Salk",
+                    "Terraske",
+                    "Lethar"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 17.8,
+                  "partyMax": 25,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Salk",
+                    "Oran"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 18.2,
+                  "partyMax": 26,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Vera",
+                    "Lethar",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 23.2,
+                  "partyMax": 36,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Lyria",
+                    "Celes"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 23.7,
+                  "partyMax": 36,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Tara",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 36.6,
+                  "partyMax": 57,
+                  "levels": [
+                    36,
+                    40,
+                    38
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Myr",
+                    "Durgan"
+                  ]
+                }
+              ],
+              "replacements": 3,
+              "recruitsTaken": 5,
+              "skippedFull": 1
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 39.666666666666664,
+            "minLevel": 26,
+            "maxLevel": 68,
+            "avgPower": 1.6666666666666667,
+            "finalNames": [
+              "Ölwe",
+              "Varrek",
+              "Terraske",
+              "Nyx",
+              "Brakka",
+              "Myr"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Luchador",
+              "Tanque",
+              "Asesino",
+              "Luchador",
+              "Soporte"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Sombra",
+              "Rayo",
+              "Sombra",
+              "Fuego",
+              "Natura"
+            ],
+            "visits": {
+              "recruit": 5,
+              "power": 4,
+              "item": 12,
+              "elite": 4,
+              "boss": 7,
+              "event": 1,
+              "battle": 8,
+              "rest": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Mordain",
+                    "Salk",
+                    "Varrek"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 5,
+                  "partyMax": 6,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Runa",
+                    "Lethar",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 6,
+                  "partyMax": 8,
+                  "levels": [
+                    7,
+                    5,
+                    7
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Zael",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9,
+                  "partyMax": 13,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Tara",
+                    "Brakka",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 11.6,
+                  "partyMax": 16,
+                  "levels": [
+                    13,
+                    14,
+                    12
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Myr",
+                    "Oran"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 19.5,
+                  "partyMax": 31,
+                  "levels": [
+                    22,
+                    22,
+                    19
+                  ],
+                  "names": [
+                    "Mordain",
+                    "Terraske",
+                    "Torvald"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          }
+        ]
+      },
+      "aldren": {
+        "runs": 200,
+        "wins": 36,
+        "winRate": 18,
+        "avgPartyAliveOnWin": 6,
+        "avgLevelOnWin": 43.7,
+        "minFinalLevelOnWin": 9,
+        "maxFinalLevelOnWin": 85,
+        "avgPowerOnWin": 1.5,
+        "avgGraveyardOnWin": 0,
+        "avgReplacements": 3.26,
+        "avgRecruitsTaken": 5,
+        "avgRecruitOfferLevelMinusParty": -0.86,
+        "maxRecruitOfferOverParty": 4.3,
+        "cityCounts": {
+          "3": 22,
+          "4": 36,
+          "5": 4,
+          "6": 138
+        },
+        "avgVisits": {
+          "battle": 6.96,
+          "elite": 3.97,
+          "boss": 6.22,
+          "recruit": 7.83,
+          "power": 4.07,
+          "rest": 0.91,
+          "item": 7.33,
+          "event": 0.27
+        },
+        "topFinalNames": [
+          [
+            "Aeliat",
+            36
+          ],
+          [
+            "Varrek",
+            14
+          ],
+          [
+            "Nyx",
+            11
+          ],
+          [
+            "Ignus",
+            11
+          ],
+          [
+            "Terraske",
+            11
+          ],
+          [
+            "Selka",
+            11
+          ],
+          [
+            "Brakka",
+            10
+          ],
+          [
+            "Salk",
+            9
+          ]
+        ],
+        "topRoles": [
+          [
+            "Tanque",
+            69
+          ],
+          [
+            "Mago",
+            44
+          ],
+          [
+            "Luchador",
+            39
+          ],
+          [
+            "Asesino",
+            30
+          ],
+          [
+            "Sanador",
+            18
+          ],
+          [
+            "Arquero",
+            12
+          ],
+          [
+            "Soporte",
+            4
+          ]
+        ],
+        "topAffinities": [
+          [
+            "Luz",
+            49
+          ],
+          [
+            "Sombra",
+            40
+          ],
+          [
+            "Fuego",
+            37
+          ],
+          [
+            "Rayo",
+            25
+          ],
+          [
+            "Tierra",
+            18
+          ],
+          [
+            "Hielo",
+            15
+          ],
+          [
+            "Natura",
+            13
+          ],
+          [
+            "Arcano",
+            11
+          ]
+        ],
+        "sampleWins": [
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 46.5,
+            "minLevel": 27,
+            "maxLevel": 74,
+            "avgPower": 1.5,
+            "finalNames": [
+              "Aeliat",
+              "Varrek",
+              "Mordain",
+              "Eir",
+              "Nyx",
+              "Ignus"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Luchador",
+              "Mago",
+              "Mago",
+              "Asesino",
+              "Mago"
+            ],
+            "finalAffinities": [
+              "Luz",
+              "Sombra",
+              "Arcano",
+              "Hielo",
+              "Sombra",
+              "Fuego"
+            ],
+            "visits": {
+              "recruit": 6,
+              "elite": 7,
+              "boss": 7,
+              "battle": 10,
+              "power": 4,
+              "item": 7,
+              "rest": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Nyx",
+                    "Ölwe"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Durgan",
+                    "Mordain",
+                    "Kael"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 7.7,
+                  "partyMax": 11,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Freya",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9.3,
+                  "partyMax": 14,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Yenna",
+                    "Hrod"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 13.4,
+                  "partyMax": 21,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Salk",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 38.8,
+                  "partyMax": 58,
+                  "levels": [
+                    41,
+                    39,
+                    41
+                  ],
+                  "names": [
+                    "Eir",
+                    "Salk",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 41,
+                  "partyMax": 58,
+                  "levels": [
+                    41,
+                    40,
+                    41
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Ölwe",
+                    "Ignus"
+                  ]
+                }
+              ],
+              "replacements": 2,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 48.666666666666664,
+            "minLevel": 39,
+            "maxLevel": 70,
+            "avgPower": 1.6666666666666667,
+            "finalNames": [
+              "Aeliat",
+              "Myr",
+              "Lethar",
+              "Ölwe",
+              "Salk",
+              "Oran"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Soporte",
+              "Arquero",
+              "Mago",
+              "Asesino",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Luz",
+              "Natura",
+              "Natura",
+              "Rayo",
+              "Sombra",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 5,
+              "item": 12,
+              "boss": 7,
+              "battle": 8,
+              "elite": 5,
+              "power": 4,
+              "rest": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Durgan",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Lethar",
+                    "Vera",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 7.7,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Skarn",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 10.3,
+                  "partyMax": 16,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Salk",
+                    "Selka",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 12.6,
+                  "partyMax": 19,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Oran",
+                    "Freya",
+                    "Selka"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 37.2,
+                  "partyMax": 54,
+                  "levels": [
+                    40,
+                    40,
+                    39
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Myr",
+                    "Ignus"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 44.333333333333336,
+            "minLevel": 26,
+            "maxLevel": 82,
+            "avgPower": 1.5,
+            "finalNames": [
+              "Aeliat",
+              "Terraske",
+              "Ignus",
+              "Eir",
+              "Selka",
+              "Drez"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Tanque",
+              "Mago",
+              "Mago",
+              "Mago",
+              "Arquero"
+            ],
+            "finalAffinities": [
+              "Luz",
+              "Rayo",
+              "Fuego",
+              "Hielo",
+              "Fuego",
+              "Veneno"
+            ],
+            "visits": {
+              "recruit": 6,
+              "item": 10,
+              "power": 4,
+              "elite": 5,
+              "boss": 7,
+              "battle": 9,
+              "rest": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Skarn",
+                    "Terraske"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 12.5,
+                  "partyMax": 18,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Celes",
+                    "Lethar",
+                    "Brakka"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 11.7,
+                  "partyMax": 19,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Drez",
+                    "Eir",
+                    "Mirel"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 11.5,
+                  "partyMax": 20,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Runa",
+                    "Mordain",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.6,
+                  "partyMax": 23,
+                  "levels": [
+                    14,
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Celes",
+                    "Nyx",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 28.6,
+                  "partyMax": 51,
+                  "levels": [
+                    29,
+                    29,
+                    31
+                  ],
+                  "names": [
+                    "Torvald",
+                    "Ragnar",
+                    "Ignus"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 33.3,
+                  "partyMax": 55,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Selka",
+                    "Varrek",
+                    "Brakka"
+                  ]
+                }
+              ],
+              "replacements": 2,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 42.833333333333336,
+            "minLevel": 28,
+            "maxLevel": 72,
+            "avgPower": 1.6666666666666667,
+            "finalNames": [
+              "Aeliat",
+              "Ragnar",
+              "Durgan",
+              "Selka",
+              "Brakka",
+              "Gorn"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Luchador",
+              "Tanque",
+              "Mago",
+              "Luchador",
+              "Luchador"
+            ],
+            "finalAffinities": [
+              "Luz",
+              "Fuego",
+              "Tierra",
+              "Fuego",
+              "Fuego",
+              "Tierra"
+            ],
+            "visits": {
+              "recruit": 6,
+              "battle": 8,
+              "rest": 3,
+              "boss": 7,
+              "power": 4,
+              "elite": 6,
+              "item": 8
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Lethar",
+                    "Skarn",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Durgan",
+                    "Ragnar",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 2.7,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Eir",
+                    "Selka"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 3.5,
+                  "partyMax": 5,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Eir",
+                    "Torvald",
+                    "Brom"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 6.2,
+                  "partyMax": 8,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Tara",
+                    "Nyx"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 6.3,
+                  "partyMax": 8,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Vera",
+                    "Brakka",
+                    "Torvald"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.7,
+                  "partyMax": 10,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Hrod",
+                    "Mirel",
+                    "Ölwe"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 19.5,
+                  "partyMax": 29,
+                  "levels": [
+                    19,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Ragnar",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 29.8,
+                  "partyMax": 45,
+                  "levels": [
+                    31,
+                    30,
+                    30
+                  ],
+                  "names": [
+                    "Vera",
+                    "Skarn",
+                    "Gorn"
+                  ]
+                }
+              ],
+              "replacements": 3,
+              "recruitsTaken": 5,
+              "skippedFull": 1
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 6,
+            "partyTotal": 6,
+            "graveyard": 0,
+            "avgLevel": 39,
+            "minLevel": 10,
+            "maxLevel": 77,
+            "avgPower": 1.6666666666666667,
+            "finalNames": [
+              "Aeliat",
+              "Seraphine",
+              "Nyx",
+              "Gorn",
+              "Lyria",
+              "Salk"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Sanador",
+              "Asesino",
+              "Luchador",
+              "Mago",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Luz",
+              "Luz",
+              "Sombra",
+              "Tierra",
+              "Arcano",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 7,
+              "battle": 7,
+              "rest": 2,
+              "item": 10,
+              "boss": 7,
+              "elite": 4,
+              "power": 5
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Brakka",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 5,
+                  "levels": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Drez",
+                    "Nyx",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 5.7,
+                  "partyMax": 10,
+                  "levels": [
+                    7,
+                    5,
+                    6
+                  ],
+                  "names": [
+                    "Gorn",
+                    "Selka",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 12.3,
+                  "partyMax": 19,
+                  "levels": [
+                    7,
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Drez",
+                    "Tara",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 12,
+                  "partyMax": 22,
+                  "levels": [
+                    14,
+                    13,
+                    14
+                  ],
+                  "names": [
+                    "Salk",
+                    "Hrod",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 24.4,
+                  "partyMax": 42,
+                  "levels": [
+                    22,
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Freya",
+                    "Kael",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 34.7,
+                  "partyMax": 56,
+                  "levels": [
+                    31,
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Ölwe",
+                    "Mirel"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 34,
+                  "partyMax": 62,
+                  "levels": [
+                    36,
+                    36,
+                    35
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Lyria",
+                    "Tara"
+                  ]
+                }
+              ],
+              "replacements": 3,
+              "recruitsTaken": 5,
+              "skippedFull": 0
+            }
+          }
+        ]
+      }
+    },
+    "argentum": {
+      "mjolinir": {
+        "runs": 200,
+        "wins": 3,
+        "winRate": 1.5,
+        "avgPartyAliveOnWin": 3.33,
+        "avgLevelOnWin": 45.6,
+        "minFinalLevelOnWin": 40,
+        "maxFinalLevelOnWin": 54,
+        "avgPowerOnWin": 1.36,
+        "avgGraveyardOnWin": 7.33,
+        "avgReplacements": 0.17,
+        "avgRecruitsTaken": 8.06,
+        "avgRecruitOfferLevelMinusParty": -0.26,
+        "maxRecruitOfferOverParty": 4.5,
+        "cityCounts": {
+          "0": 3,
+          "1": 1,
+          "2": 8,
+          "3": 45,
+          "4": 48,
+          "5": 29,
+          "6": 66
+        },
+        "avgVisits": {
+          "battle": 10.73,
+          "elite": 0.25,
+          "boss": 5.41,
+          "recruit": 5.42,
+          "power": 5.21,
+          "rest": 4.97,
+          "item": 0.51,
+          "event": 0
+        },
+        "topFinalNames": [
+          [
+            "Terraske",
+            3
+          ],
+          [
+            "Ölwe",
+            2
+          ],
+          [
+            "Durgan",
+            1
+          ],
+          [
+            "Varrek",
+            1
+          ],
+          [
+            "Gorn",
+            1
+          ],
+          [
+            "Lyria",
+            1
+          ],
+          [
+            "Lethar",
+            1
+          ]
+        ],
+        "topRoles": [
+          [
+            "Tanque",
+            4
+          ],
+          [
+            "Mago",
+            3
+          ],
+          [
+            "Luchador",
+            2
+          ],
+          [
+            "Arquero",
+            1
+          ]
+        ],
+        "topAffinities": [
+          [
+            "Rayo",
+            5
+          ],
+          [
+            "Tierra",
+            2
+          ],
+          [
+            "Sombra",
+            1
+          ],
+          [
+            "Arcano",
+            1
+          ],
+          [
+            "Natura",
+            1
+          ]
+        ],
+        "sampleWins": [
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 3,
+            "partyTotal": 3,
+            "graveyard": 8,
+            "avgLevel": 43.666666666666664,
+            "minLevel": 42,
+            "maxLevel": 46,
+            "avgPower": 1.3333333333333333,
+            "finalNames": [
+              "Terraske",
+              "Durgan",
+              "Varrek"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Tanque",
+              "Luchador"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Tierra",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 7,
+              "battle": 12,
+              "power": 6,
+              "rest": 6,
+              "boss": 7,
+              "item": 2,
+              "elite": 2
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Torvald",
+                    "Nyx"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 9,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Yenna"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.7,
+                  "partyMax": 10,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Aeliat",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 12.3,
+                  "partyMax": 14,
+                  "levels": [
+                    13,
+                    12
+                  ],
+                  "names": [
+                    "Hrod",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.5,
+                  "partyMax": 15,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Brom",
+                    "Seraphine"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 17.6,
+                  "partyMax": 19,
+                  "levels": [
+                    21,
+                    21
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Brakka"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 19.2,
+                  "partyMax": 22,
+                  "levels": [
+                    20,
+                    21
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 23.8,
+                  "partyMax": 26,
+                  "levels": [
+                    23,
+                    25
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 32.6,
+                  "partyMax": 34,
+                  "levels": [
+                    35,
+                    36
+                  ],
+                  "names": [
+                    "Celes",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 34.2,
+                  "partyMax": 37,
+                  "levels": [
+                    34,
+                    33
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 38,
+                  "partyMax": 41,
+                  "levels": [
+                    37,
+                    37
+                  ],
+                  "names": [
+                    "Celes",
+                    "Lucien"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 10,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 4,
+            "partyTotal": 4,
+            "graveyard": 7,
+            "avgLevel": 44.5,
+            "minLevel": 40,
+            "maxLevel": 54,
+            "avgPower": 1.75,
+            "finalNames": [
+              "Terraske",
+              "Ölwe",
+              "Gorn",
+              "Lyria"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Mago",
+              "Luchador",
+              "Mago"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Rayo",
+              "Tierra",
+              "Arcano"
+            ],
+            "visits": {
+              "recruit": 7,
+              "battle": 14,
+              "power": 7,
+              "rest": 6,
+              "boss": 7,
+              "item": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Aeliat",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 9,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Myr",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.7,
+                  "partyMax": 10,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Vexa"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 12,
+                  "partyMax": 16,
+                  "levels": [
+                    12,
+                    11
+                  ],
+                  "names": [
+                    "Ignus",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14,
+                  "partyMax": 20,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Zael",
+                    "Oran"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 17.8,
+                  "partyMax": 23,
+                  "levels": [
+                    20,
+                    21
+                  ],
+                  "names": [
+                    "Selka",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 19.4,
+                  "partyMax": 24,
+                  "levels": [
+                    18,
+                    22
+                  ],
+                  "names": [
+                    "Torvald",
+                    "Mirel"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 24.4,
+                  "partyMax": 28,
+                  "levels": [
+                    24,
+                    25
+                  ],
+                  "names": [
+                    "Zael",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 26,
+                  "partyMax": 32,
+                  "levels": [
+                    25,
+                    27
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Ignus"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 31.8,
+                  "partyMax": 36,
+                  "levels": [
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Oran",
+                    "Gorn"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 32.7,
+                  "partyMax": 37,
+                  "levels": [
+                    32,
+                    34
+                  ],
+                  "names": [
+                    "Selka",
+                    "Ölwe"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 37.8,
+                  "partyMax": 44,
+                  "levels": [
+                    37,
+                    38
+                  ],
+                  "names": [
+                    "Kael",
+                    "Lyria"
+                  ]
+                }
+              ],
+              "replacements": 2,
+              "recruitsTaken": 10,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 3,
+            "partyTotal": 3,
+            "graveyard": 7,
+            "avgLevel": 48.666666666666664,
+            "minLevel": 44,
+            "maxLevel": 54,
+            "avgPower": 1,
+            "finalNames": [
+              "Terraske",
+              "Lethar",
+              "Ölwe"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Arquero",
+              "Mago"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Natura",
+              "Rayo"
+            ],
+            "visits": {
+              "recruit": 6,
+              "battle": 14,
+              "power": 5,
+              "rest": 4,
+              "boss": 7,
+              "item": 3,
+              "elite": 3
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Drez",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 7,
+                  "partyMax": 8,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Yenna",
+                    "Salk"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 9,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Yenna",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 11.8,
+                  "partyMax": 13,
+                  "levels": [
+                    12,
+                    14
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.2,
+                  "partyMax": 15,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Eir",
+                    "Vexa"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 27.2,
+                  "partyMax": 30,
+                  "levels": [
+                    29,
+                    30
+                  ],
+                  "names": [
+                    "Selka",
+                    "Seraphine"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 28.2,
+                  "partyMax": 31,
+                  "levels": [
+                    30,
+                    27
+                  ],
+                  "names": [
+                    "Lethar",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 38.3,
+                  "partyMax": 42,
+                  "levels": [
+                    38,
+                    40
+                  ],
+                  "names": [
+                    "Myr",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 41.2,
+                  "partyMax": 47,
+                  "levels": [
+                    44,
+                    41
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Ariana"
+                  ]
+                }
+              ],
+              "replacements": 0,
+              "recruitsTaken": 9,
+              "skippedFull": 0
+            }
+          }
+        ]
+      },
+      "aelion": {
+        "runs": 200,
+        "wins": 12,
+        "winRate": 6,
+        "avgPartyAliveOnWin": 2.67,
+        "avgLevelOnWin": 49.8,
+        "minFinalLevelOnWin": 37,
+        "maxFinalLevelOnWin": 63,
+        "avgPowerOnWin": 1.76,
+        "avgGraveyardOnWin": 8.25,
+        "avgReplacements": 0.2,
+        "avgRecruitsTaken": 7.55,
+        "avgRecruitOfferLevelMinusParty": -0.19,
+        "maxRecruitOfferOverParty": 4.5,
+        "cityCounts": {
+          "0": 3,
+          "1": 18,
+          "2": 21,
+          "3": 33,
+          "4": 38,
+          "5": 14,
+          "6": 73
+        },
+        "avgVisits": {
+          "battle": 9.98,
+          "elite": 0.38,
+          "boss": 5.04,
+          "recruit": 5.13,
+          "power": 4.75,
+          "rest": 4.5,
+          "item": 0.65,
+          "event": 0
+        },
+        "topFinalNames": [
+          [
+            "Ölwe",
+            6
+          ],
+          [
+            "Aeliat",
+            3
+          ],
+          [
+            "Terraske",
+            3
+          ],
+          [
+            "Brakka",
+            2
+          ],
+          [
+            "Myr",
+            2
+          ],
+          [
+            "Skarn",
+            2
+          ],
+          [
+            "Salk",
+            2
+          ],
+          [
+            "Nyx",
+            2
+          ]
+        ],
+        "topRoles": [
+          [
+            "Tanque",
+            9
+          ],
+          [
+            "Mago",
+            8
+          ],
+          [
+            "Asesino",
+            7
+          ],
+          [
+            "Luchador",
+            4
+          ],
+          [
+            "Soporte",
+            2
+          ],
+          [
+            "Sanador",
+            1
+          ],
+          [
+            "Arquero",
+            1
+          ]
+        ],
+        "topAffinities": [
+          [
+            "Rayo",
+            11
+          ],
+          [
+            "Sombra",
+            6
+          ],
+          [
+            "Fuego",
+            3
+          ],
+          [
+            "Luz",
+            3
+          ],
+          [
+            "Natura",
+            3
+          ],
+          [
+            "Arcano",
+            2
+          ],
+          [
+            "Veneno",
+            2
+          ],
+          [
+            "Tierra",
+            1
+          ]
+        ],
+        "sampleWins": [
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 1,
+            "partyTotal": 1,
+            "graveyard": 11,
+            "avgLevel": 61,
+            "minLevel": 61,
+            "maxLevel": 61,
+            "avgPower": 3,
+            "finalNames": [
+              "Ölwe"
+            ],
+            "finalRoles": [
+              "Mago"
+            ],
+            "finalAffinities": [
+              "Rayo"
+            ],
+            "visits": {
+              "recruit": 7,
+              "battle": 14,
+              "power": 7,
+              "rest": 6,
+              "boss": 7,
+              "item": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 10,
+                  "partyMax": 14,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Gorn"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 10,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Myr",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14,
+                  "partyMax": 21,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Selka",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 16.3,
+                  "partyMax": 22,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Hrod",
+                    "Brom"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20.3,
+                  "partyMax": 31,
+                  "levels": [
+                    19,
+                    21
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Varrek"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 22,
+                  "partyMax": 35,
+                  "levels": [
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 26.2,
+                  "partyMax": 41,
+                  "levels": [
+                    26,
+                    27
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Myr"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 27.6,
+                  "partyMax": 42,
+                  "levels": [
+                    31,
+                    29
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Lethar"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 33.4,
+                  "partyMax": 48,
+                  "levels": [
+                    33,
+                    33
+                  ],
+                  "names": [
+                    "Lethar",
+                    "Seraphine"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 34.3,
+                  "partyMax": 49,
+                  "levels": [
+                    33,
+                    33
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Yenna"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 40.6,
+                  "partyMax": 53,
+                  "levels": [
+                    41,
+                    43
+                  ],
+                  "names": [
+                    "Vera",
+                    "Zael"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 11,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 5,
+            "partyTotal": 5,
+            "graveyard": 4,
+            "avgLevel": 45.8,
+            "minLevel": 42,
+            "maxLevel": 52,
+            "avgPower": 1.4,
+            "finalNames": [
+              "Ölwe",
+              "Brakka",
+              "Aeliat",
+              "Ariana",
+              "Mordain"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Luchador",
+              "Tanque",
+              "Sanador",
+              "Mago"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Fuego",
+              "Luz",
+              "Natura",
+              "Arcano"
+            ],
+            "visits": {
+              "recruit": 6,
+              "battle": 14,
+              "power": 5,
+              "rest": 4,
+              "boss": 7,
+              "item": 3,
+              "elite": 3
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Lethar",
+                    "Yenna"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.5,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9,
+                  "partyMax": 12,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Vexa",
+                    "Lucien"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 12.5,
+                  "partyMax": 16,
+                  "levels": [
+                    14,
+                    13
+                  ],
+                  "names": [
+                    "Zael",
+                    "Nyx"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.6,
+                  "partyMax": 17,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Celes",
+                    "Brakka"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 33.3,
+                  "partyMax": 38,
+                  "levels": [
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Aeliat",
+                    "Lyria"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 34.8,
+                  "partyMax": 40,
+                  "levels": [
+                    38,
+                    37
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 36.3,
+                  "partyMax": 41,
+                  "levels": [
+                    37,
+                    37
+                  ],
+                  "names": [
+                    "Tara",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 40.6,
+                  "partyMax": 45,
+                  "levels": [
+                    41,
+                    41
+                  ],
+                  "names": [
+                    "Yenna",
+                    "Mordain"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 8,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 4,
+            "partyTotal": 4,
+            "graveyard": 9,
+            "avgLevel": 49.25,
+            "minLevel": 46,
+            "maxLevel": 57,
+            "avgPower": 1.75,
+            "finalNames": [
+              "Ölwe",
+              "Varrek",
+              "Oran",
+              "Aeliat"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Luchador",
+              "Asesino",
+              "Tanque"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Sombra",
+              "Sombra",
+              "Luz"
+            ],
+            "visits": {
+              "recruit": 8,
+              "battle": 12,
+              "power": 6,
+              "rest": 6,
+              "boss": 7,
+              "item": 2,
+              "elite": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Yenna",
+                    "Lucien"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 9,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Ignus",
+                    "Kael"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9.7,
+                  "partyMax": 13,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Tara",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.8,
+                  "partyMax": 20,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Ragnar"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 16,
+                  "partyMax": 24,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Skarn"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20.3,
+                  "partyMax": 28,
+                  "levels": [
+                    21,
+                    21
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Salk"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 22.5,
+                  "partyMax": 29,
+                  "levels": [
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Mordain",
+                    "Kael"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 27,
+                  "partyMax": 35,
+                  "levels": [
+                    26,
+                    28
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 30.5,
+                  "partyMax": 43,
+                  "levels": [
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Torvald",
+                    "Tara"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 34.5,
+                  "partyMax": 46,
+                  "levels": [
+                    38,
+                    38
+                  ],
+                  "names": [
+                    "Zael",
+                    "Varrek"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 37.5,
+                  "partyMax": 47,
+                  "levels": [
+                    41,
+                    39
+                  ],
+                  "names": [
+                    "Oran",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 41.8,
+                  "partyMax": 53,
+                  "levels": [
+                    42,
+                    42
+                  ],
+                  "names": [
+                    "Tara",
+                    "Aeliat"
+                  ]
+                }
+              ],
+              "replacements": 0,
+              "recruitsTaken": 12,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 3,
+            "partyTotal": 3,
+            "graveyard": 8,
+            "avgLevel": 47.666666666666664,
+            "minLevel": 42,
+            "maxLevel": 55,
+            "avgPower": 1.6666666666666667,
+            "finalNames": [
+              "Ölwe",
+              "Terraske",
+              "Myr"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Tanque",
+              "Soporte"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Rayo",
+              "Natura"
+            ],
+            "visits": {
+              "recruit": 8,
+              "battle": 12,
+              "power": 5,
+              "rest": 5,
+              "boss": 7,
+              "item": 3,
+              "elite": 2
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Zael",
+                    "Brom"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.5,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Tara",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9,
+                  "partyMax": 12,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Gorn",
+                    "Ignus"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 12.3,
+                  "partyMax": 18,
+                  "levels": [
+                    13,
+                    11
+                  ],
+                  "names": [
+                    "Ragnar",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.4,
+                  "partyMax": 19,
+                  "levels": [
+                    14,
+                    12
+                  ],
+                  "names": [
+                    "Selka",
+                    "Ignus"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 22.8,
+                  "partyMax": 28,
+                  "levels": [
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Tara"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 25.8,
+                  "partyMax": 33,
+                  "levels": [
+                    28,
+                    27
+                  ],
+                  "names": [
+                    "Ignus",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 29.8,
+                  "partyMax": 38,
+                  "levels": [
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Selka",
+                    "Gorn"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 33,
+                  "partyMax": 41,
+                  "levels": [
+                    34,
+                    36
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Oran"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 34.5,
+                  "partyMax": 42,
+                  "levels": [
+                    35,
+                    35
+                  ],
+                  "names": [
+                    "Terraske",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 40.2,
+                  "partyMax": 48,
+                  "levels": [
+                    42,
+                    39
+                  ],
+                  "names": [
+                    "Myr",
+                    "Kael"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 10,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 4,
+            "partyTotal": 4,
+            "graveyard": 8,
+            "avgLevel": 44.25,
+            "minLevel": 41,
+            "maxLevel": 48,
+            "avgPower": 1.5,
+            "finalNames": [
+              "Ölwe",
+              "Skarn",
+              "Brakka",
+              "Salk"
+            ],
+            "finalRoles": [
+              "Mago",
+              "Asesino",
+              "Luchador",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Rayo",
+              "Veneno",
+              "Fuego",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 8,
+              "battle": 12,
+              "power": 6,
+              "rest": 6,
+              "boss": 7,
+              "item": 2,
+              "elite": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Runa",
+                    "Brom"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 9,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Ignus",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9.7,
+                  "partyMax": 13,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Tara",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 12.8,
+                  "partyMax": 19,
+                  "levels": [
+                    14,
+                    12
+                  ],
+                  "names": [
+                    "Salk",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14.5,
+                  "partyMax": 20,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Tara",
+                    "Varrek"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 18.4,
+                  "partyMax": 24,
+                  "levels": [
+                    20,
+                    17
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 19.7,
+                  "partyMax": 25,
+                  "levels": [
+                    20,
+                    19
+                  ],
+                  "names": [
+                    "Gorn",
+                    "Ignus"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 24.8,
+                  "partyMax": 31,
+                  "levels": [
+                    25,
+                    27
+                  ],
+                  "names": [
+                    "Vera",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 27.2,
+                  "partyMax": 33,
+                  "levels": [
+                    29,
+                    26
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Yenna"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 30.6,
+                  "partyMax": 38,
+                  "levels": [
+                    33,
+                    30
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Ignus"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 33,
+                  "partyMax": 39,
+                  "levels": [
+                    36,
+                    33
+                  ],
+                  "names": [
+                    "Salk",
+                    "Tara"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 37.8,
+                  "partyMax": 43,
+                  "levels": [
+                    37,
+                    41
+                  ],
+                  "names": [
+                    "Mirel",
+                    "Lyria"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 11,
+              "skippedFull": 0
+            }
+          }
+        ]
+      },
+      "aldren": {
+        "runs": 200,
+        "wins": 5,
+        "winRate": 2.5,
+        "avgPartyAliveOnWin": 2,
+        "avgLevelOnWin": 54.4,
+        "minFinalLevelOnWin": 39,
+        "maxFinalLevelOnWin": 61,
+        "avgPowerOnWin": 1.92,
+        "avgGraveyardOnWin": 9,
+        "avgReplacements": 0.14,
+        "avgRecruitsTaken": 7.87,
+        "avgRecruitOfferLevelMinusParty": -0.37,
+        "maxRecruitOfferOverParty": 4.5,
+        "cityCounts": {
+          "0": 6,
+          "1": 3,
+          "2": 7,
+          "3": 56,
+          "4": 38,
+          "5": 22,
+          "6": 68
+        },
+        "avgVisits": {
+          "battle": 10.41,
+          "elite": 0.27,
+          "boss": 5.24,
+          "recruit": 5.3,
+          "power": 5.03,
+          "rest": 4.79,
+          "item": 0.56,
+          "event": 0
+        },
+        "topFinalNames": [
+          [
+            "Aeliat",
+            5
+          ],
+          [
+            "Nyx",
+            2
+          ],
+          [
+            "Salk",
+            1
+          ],
+          [
+            "Lethar",
+            1
+          ],
+          [
+            "Brakka",
+            1
+          ]
+        ],
+        "topRoles": [
+          [
+            "Tanque",
+            5
+          ],
+          [
+            "Asesino",
+            3
+          ],
+          [
+            "Arquero",
+            1
+          ],
+          [
+            "Luchador",
+            1
+          ]
+        ],
+        "topAffinities": [
+          [
+            "Luz",
+            5
+          ],
+          [
+            "Sombra",
+            3
+          ],
+          [
+            "Natura",
+            1
+          ],
+          [
+            "Fuego",
+            1
+          ]
+        ],
+        "sampleWins": [
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 1,
+            "partyTotal": 1,
+            "graveyard": 10,
+            "avgLevel": 58,
+            "minLevel": 58,
+            "maxLevel": 58,
+            "avgPower": 2,
+            "finalNames": [
+              "Aeliat"
+            ],
+            "finalRoles": [
+              "Tanque"
+            ],
+            "finalAffinities": [
+              "Luz"
+            ],
+            "visits": {
+              "recruit": 7,
+              "battle": 14,
+              "power": 6,
+              "rest": 5,
+              "boss": 7,
+              "item": 2,
+              "elite": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Lethar",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.5,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Gorn"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9,
+                  "partyMax": 12,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Gorn",
+                    "Salk"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13,
+                  "partyMax": 18,
+                  "levels": [
+                    14,
+                    13
+                  ],
+                  "names": [
+                    "Eir",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14,
+                  "partyMax": 19,
+                  "levels": [
+                    14,
+                    13
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Terraske"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 17.8,
+                  "partyMax": 23,
+                  "levels": [
+                    20,
+                    20
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Torvald"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 19.2,
+                  "partyMax": 24,
+                  "levels": [
+                    22,
+                    20
+                  ],
+                  "names": [
+                    "Drez",
+                    "Yenna"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 31.7,
+                  "partyMax": 41,
+                  "levels": [
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Freya",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 36.7,
+                  "partyMax": 46,
+                  "levels": [
+                    36,
+                    38
+                  ],
+                  "names": [
+                    "Ariana",
+                    "Myr"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 37.5,
+                  "partyMax": 47,
+                  "levels": [
+                    41,
+                    39
+                  ],
+                  "names": [
+                    "Drez",
+                    "Vera"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 43.8,
+                  "partyMax": 51,
+                  "levels": [
+                    43,
+                    46
+                  ],
+                  "names": [
+                    "Ragnar",
+                    "Lethar"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 10,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 5,
+            "partyTotal": 5,
+            "graveyard": 5,
+            "avgLevel": 43.4,
+            "minLevel": 39,
+            "maxLevel": 49,
+            "avgPower": 1.6,
+            "finalNames": [
+              "Aeliat",
+              "Salk",
+              "Lethar",
+              "Nyx",
+              "Brakka"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Asesino",
+              "Arquero",
+              "Asesino",
+              "Luchador"
+            ],
+            "finalAffinities": [
+              "Luz",
+              "Sombra",
+              "Natura",
+              "Sombra",
+              "Fuego"
+            ],
+            "visits": {
+              "recruit": 7,
+              "battle": 14,
+              "power": 7,
+              "rest": 6,
+              "boss": 7,
+              "item": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Oran",
+                    "Ragnar"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9.5,
+                  "partyMax": 12,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Salk",
+                    "Drez"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 10.7,
+                  "partyMax": 16,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Lucien"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.8,
+                  "partyMax": 20,
+                  "levels": [
+                    13,
+                    14
+                  ],
+                  "names": [
+                    "Oran",
+                    "Durgan"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14.8,
+                  "partyMax": 21,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Vera",
+                    "Zael"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 19,
+                  "partyMax": 25,
+                  "levels": [
+                    22,
+                    19
+                  ],
+                  "names": [
+                    "Kael",
+                    "Lethar"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20.5,
+                  "partyMax": 26,
+                  "levels": [
+                    21,
+                    21
+                  ],
+                  "names": [
+                    "Drez",
+                    "Gorn"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 25.8,
+                  "partyMax": 30,
+                  "levels": [
+                    25,
+                    26
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Lethar"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 26.8,
+                  "partyMax": 31,
+                  "levels": [
+                    29,
+                    26
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Lucien"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 32.2,
+                  "partyMax": 35,
+                  "levels": [
+                    33,
+                    33
+                  ],
+                  "names": [
+                    "Nyx",
+                    "Myr"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 33.3,
+                  "partyMax": 36,
+                  "levels": [
+                    33,
+                    36
+                  ],
+                  "names": [
+                    "Lyria",
+                    "Salk"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 37.8,
+                  "partyMax": 42,
+                  "levels": [
+                    41,
+                    38
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Drez"
+                  ]
+                }
+              ],
+              "replacements": 3,
+              "recruitsTaken": 9,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 2,
+            "partyTotal": 2,
+            "graveyard": 9,
+            "avgLevel": 51.5,
+            "minLevel": 51,
+            "maxLevel": 52,
+            "avgPower": 2,
+            "finalNames": [
+              "Aeliat",
+              "Nyx"
+            ],
+            "finalRoles": [
+              "Tanque",
+              "Asesino"
+            ],
+            "finalAffinities": [
+              "Luz",
+              "Sombra"
+            ],
+            "visits": {
+              "recruit": 8,
+              "battle": 12,
+              "power": 5,
+              "rest": 5,
+              "boss": 7,
+              "item": 3,
+              "elite": 2
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Runa",
+                    "Terraske"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 9,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Tara",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14,
+                  "partyMax": 15,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Mordain",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 15,
+                  "partyMax": 16,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Drez",
+                    "Ariana"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 18.5,
+                  "partyMax": 22,
+                  "levels": [
+                    18,
+                    22
+                  ],
+                  "names": [
+                    "Ragnar",
+                    "Yenna"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20.8,
+                  "partyMax": 26,
+                  "levels": [
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Freya",
+                    "Kael"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 25.4,
+                  "partyMax": 30,
+                  "levels": [
+                    26,
+                    28
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Ölwe"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 29.6,
+                  "partyMax": 33,
+                  "levels": [
+                    31,
+                    31
+                  ],
+                  "names": [
+                    "Salk",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 39.3,
+                  "partyMax": 43,
+                  "levels": [
+                    38,
+                    39
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 42.3,
+                  "partyMax": 46,
+                  "levels": [
+                    41,
+                    45
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Nyx"
+                  ]
+                }
+              ],
+              "replacements": 0,
+              "recruitsTaken": 10,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 1,
+            "partyTotal": 1,
+            "graveyard": 12,
+            "avgLevel": 58,
+            "minLevel": 58,
+            "maxLevel": 58,
+            "avgPower": 2,
+            "finalNames": [
+              "Aeliat"
+            ],
+            "finalRoles": [
+              "Tanque"
+            ],
+            "finalAffinities": [
+              "Luz"
+            ],
+            "visits": {
+              "recruit": 7,
+              "battle": 14,
+              "power": 7,
+              "rest": 6,
+              "boss": 7,
+              "item": 1
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Seraphine",
+                    "Torvald"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8.5,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Brakka",
+                    "Selka"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 10,
+                  "partyMax": 15,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Ölwe",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 14,
+                  "partyMax": 22,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Oran",
+                    "Freya"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 15.8,
+                  "partyMax": 23,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Myr"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20,
+                  "partyMax": 29,
+                  "levels": [
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Skarn",
+                    "Eir"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 21.4,
+                  "partyMax": 30,
+                  "levels": [
+                    21,
+                    22
+                  ],
+                  "names": [
+                    "Myr",
+                    "Ölwe"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 26.4,
+                  "partyMax": 34,
+                  "levels": [
+                    29,
+                    25
+                  ],
+                  "names": [
+                    "Vera",
+                    "Brakka"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 28.8,
+                  "partyMax": 35,
+                  "levels": [
+                    31,
+                    28
+                  ],
+                  "names": [
+                    "Ignus",
+                    "Selka"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 35.5,
+                  "partyMax": 44,
+                  "levels": [
+                    36,
+                    39
+                  ],
+                  "names": [
+                    "Hrod",
+                    "Lucien"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 37.2,
+                  "partyMax": 45,
+                  "levels": [
+                    37,
+                    40
+                  ],
+                  "names": [
+                    "Durgan",
+                    "Myr"
+                  ]
+                },
+                {
+                  "city": 6,
+                  "partyAvg": 43.4,
+                  "partyMax": 52,
+                  "levels": [
+                    43,
+                    43
+                  ],
+                  "names": [
+                    "Mordain",
+                    "Skarn"
+                  ]
+                }
+              ],
+              "replacements": 0,
+              "recruitsTaken": 12,
+              "skippedFull": 0
+            }
+          },
+          {
+            "victory": true,
+            "gameOver": false,
+            "cityIndex": 6,
+            "partyAlive": 1,
+            "partyTotal": 1,
+            "graveyard": 9,
+            "avgLevel": 61,
+            "minLevel": 61,
+            "maxLevel": 61,
+            "avgPower": 2,
+            "finalNames": [
+              "Aeliat"
+            ],
+            "finalRoles": [
+              "Tanque"
+            ],
+            "finalAffinities": [
+              "Luz"
+            ],
+            "visits": {
+              "recruit": 6,
+              "battle": 14,
+              "power": 6,
+              "rest": 5,
+              "boss": 7,
+              "item": 1,
+              "elite": 3
+            },
+            "qa": {
+              "recruitOffers": [
+                {
+                  "city": 0,
+                  "partyAvg": 4,
+                  "partyMax": 4,
+                  "levels": [
+                    2,
+                    2
+                  ],
+                  "names": [
+                    "Varrek",
+                    "Lucien"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 8,
+                  "partyMax": 9,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Zael",
+                    "Brakka"
+                  ]
+                },
+                {
+                  "city": 1,
+                  "partyAvg": 9.7,
+                  "partyMax": 11,
+                  "levels": [
+                    7,
+                    7
+                  ],
+                  "names": [
+                    "Celes",
+                    "Salk"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 13.5,
+                  "partyMax": 20,
+                  "levels": [
+                    14,
+                    13
+                  ],
+                  "names": [
+                    "Salk",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 2,
+                  "partyAvg": 15.8,
+                  "partyMax": 24,
+                  "levels": [
+                    14,
+                    14
+                  ],
+                  "names": [
+                    "Drez",
+                    "Runa"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 20.5,
+                  "partyMax": 28,
+                  "levels": [
+                    22,
+                    22
+                  ],
+                  "names": [
+                    "Lucien",
+                    "Ragnar"
+                  ]
+                },
+                {
+                  "city": 3,
+                  "partyAvg": 21.8,
+                  "partyMax": 29,
+                  "levels": [
+                    21,
+                    22
+                  ],
+                  "names": [
+                    "Myr",
+                    "Lethar"
+                  ]
+                },
+                {
+                  "city": 4,
+                  "partyAvg": 30,
+                  "partyMax": 37,
+                  "levels": [
+                    31,
+                    29
+                  ],
+                  "names": [
+                    "Brom",
+                    "Mordain"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 33.2,
+                  "partyMax": 40,
+                  "levels": [
+                    32,
+                    33
+                  ],
+                  "names": [
+                    "Tara",
+                    "Ölwe"
+                  ]
+                },
+                {
+                  "city": 5,
+                  "partyAvg": 34.7,
+                  "partyMax": 44,
+                  "levels": [
+                    34,
+                    34
+                  ],
+                  "names": [
+                    "Freya",
+                    "Oran"
+                  ]
+                }
+              ],
+              "replacements": 1,
+              "recruitsTaken": 9,
+              "skippedFull": 0
+            }
+          }
+        ]
+      }
+    }
+  }
+}

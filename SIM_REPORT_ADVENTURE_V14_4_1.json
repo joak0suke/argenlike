@@ -1,0 +1,128 @@
+{
+  "mode": "adventure",
+  "runs": 300,
+  "wins": 121,
+  "winRate": 40.3,
+  "avgPartyAliveOnWin": 6,
+  "avgGraveyardOnWin": 0,
+  "cityCounts": {
+    "0": 2,
+    "3": 11,
+    "4": 28,
+    "5": 4,
+    "6": 255
+  },
+  "avgNodes": {
+    "battle": 7.29,
+    "elite": 4.65,
+    "boss": 6.64,
+    "recruit": 7.2,
+    "power": 4.39,
+    "rest": 1.01,
+    "item": 8.35,
+    "event": 0.34
+  },
+  "samples": [
+    {
+      "victory": false,
+      "cityIndex": 4,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 6,
+      "graveyard": 0,
+      "powerAvg": 0
+    },
+    {
+      "victory": false,
+      "cityIndex": 6,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 6,
+      "graveyard": 0,
+      "powerAvg": 0
+    },
+    {
+      "victory": false,
+      "cityIndex": 6,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 6,
+      "graveyard": 0,
+      "powerAvg": 0
+    },
+    {
+      "victory": true,
+      "cityIndex": 6,
+      "partyAlive": 6,
+      "gameOver": false,
+      "levels": [
+        66,
+        35,
+        48,
+        38,
+        44,
+        44
+      ],
+      "dead": 0,
+      "graveyard": 0,
+      "powerAvg": 1.67
+    },
+    {
+      "victory": false,
+      "cityIndex": 6,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 6,
+      "graveyard": 0,
+      "powerAvg": 0
+    },
+    {
+      "victory": true,
+      "cityIndex": 6,
+      "partyAlive": 6,
+      "gameOver": false,
+      "levels": [
+        41,
+        41,
+        49,
+        37,
+        34,
+        68
+      ],
+      "dead": 0,
+      "graveyard": 0,
+      "powerAvg": 1.33
+    },
+    {
+      "victory": true,
+      "cityIndex": 6,
+      "partyAlive": 6,
+      "gameOver": false,
+      "levels": [
+        43,
+        47,
+        32,
+        60,
+        36,
+        43
+      ],
+      "dead": 0,
+      "graveyard": 0,
+      "powerAvg": 1.5
+    },
+    {
+      "victory": false,
+      "cityIndex": 6,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 6,
+      "graveyard": 0,
+      "powerAvg": 0
+    }
+  ]
+}

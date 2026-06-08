@@ -1,0 +1,114 @@
+{
+  "mode": "argentum",
+  "runs": 300,
+  "wins": 23,
+  "winRate": 7.7,
+  "avgPartyAliveOnWin": 2.3,
+  "avgGraveyardOnWin": 9.61,
+  "cityCounts": {
+    "0": 8,
+    "1": 7,
+    "2": 6,
+    "3": 45,
+    "4": 64,
+    "5": 46,
+    "6": 124
+  },
+  "avgNodes": {
+    "battle": 11.11,
+    "elite": 0.23,
+    "boss": 5.56,
+    "recruit": 5.61,
+    "power": 5.37,
+    "rest": 5.02,
+    "item": 0.62,
+    "event": 0
+  },
+  "samples": [
+    {
+      "victory": false,
+      "cityIndex": 6,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 0,
+      "graveyard": 12,
+      "powerAvg": 0
+    },
+    {
+      "victory": false,
+      "cityIndex": 6,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 0,
+      "graveyard": 12,
+      "powerAvg": 0
+    },
+    {
+      "victory": false,
+      "cityIndex": 1,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 0,
+      "graveyard": 3,
+      "powerAvg": 0
+    },
+    {
+      "victory": false,
+      "cityIndex": 2,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 0,
+      "graveyard": 5,
+      "powerAvg": 0
+    },
+    {
+      "victory": false,
+      "cityIndex": 5,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 0,
+      "graveyard": 10,
+      "powerAvg": 0
+    },
+    {
+      "victory": false,
+      "cityIndex": 3,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 0,
+      "graveyard": 6,
+      "powerAvg": 0
+    },
+    {
+      "victory": true,
+      "cityIndex": 6,
+      "partyAlive": 4,
+      "gameOver": false,
+      "levels": [
+        47,
+        56,
+        48,
+        58
+      ],
+      "dead": 0,
+      "graveyard": 7,
+      "powerAvg": 1.5
+    },
+    {
+      "victory": false,
+      "cityIndex": 6,
+      "partyAlive": 0,
+      "gameOver": true,
+      "levels": [],
+      "dead": 0,
+      "graveyard": 13,
+      "powerAvg": 0
+    }
+  ]
+}
