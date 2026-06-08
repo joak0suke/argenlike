@@ -1,0 +1,8 @@
+v10 ghostfix
+- Muertos = fantasmas hasta fogata o jefe final del mapa.
+- Fogata restaura 100% HP y resucita a toda la party.
+- Jefe final de mapa restaura 100% HP y resucita a toda la party.
+- Pergamino de resurrección desactivado en esta versión para respetar la nueva regla.
+- NPCs/elites muertos pasan a fantasma.
+- Monstruos muertos se desvanecen.
+- Remapeo visual de monstruos y bosses a sprites AO más coherentes.

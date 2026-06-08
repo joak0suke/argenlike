@@ -1,7 +1,0 @@
-v12-real-sprites
-- Replaced invented v11 visuals with sprites cut from the uploaded sheets.
-- 36 heroes still preserved: 9 affinities x 4 characters.
-- Normal enemies use uploaded monsters: rat, snake, wolves, spiders, scorpion, golems, tree/treant, abyss eye.
-- Bosses remapped to uploaded monster sprites.
-- Speed tuning: 1x unchanged; 2x is previous AUTO speed; AUTO is slightly faster.
-- Save key: argenlike_v12_real_sprites_save

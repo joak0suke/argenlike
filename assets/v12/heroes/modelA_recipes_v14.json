@@ -1,0 +1,326 @@
+[
+  {
+    "id": "mjolinir",
+    "name": "Mjolinir",
+    "race": "Enano",
+    "className": "Guerrero",
+    "affinity": "Rayo",
+    "classGroup": "fighter",
+    "gear": "{'helmet': ('2302.png', 'cell', 0), 'weapon': ('2071.png', 'comp', 0, 'rotate90'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 33), 'shield_offset': (14, 37), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "aelion",
+    "name": "Aelion",
+    "race": "Humano",
+    "className": "Mago",
+    "affinity": "Rayo",
+    "classGroup": "mage",
+    "gear": "{'hat': None, 'weapon': ('2063.png', 'comp', 29, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "vera",
+    "name": "Vera",
+    "race": "Elfa",
+    "className": "Cazador",
+    "affinity": "Rayo",
+    "classGroup": "archer",
+    "gear": "{'hat': None, 'weapon': ('2046.png', 'comp', 23, 'none'), 'shield': None, 'weapon_offset': (-34, 31), 'shield_offset': None}"
+  },
+  {
+    "id": "torvald",
+    "name": "Torvald",
+    "race": "Humano",
+    "className": "Paladín",
+    "affinity": "Rayo",
+    "classGroup": "tank",
+    "gear": "{'helmet': ('2302.png', 'cell', 0), 'weapon': ('2064.png', 'comp', 0, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 34), 'shield_offset': (14, 37), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "seraphine",
+    "name": "Seraphine",
+    "race": "Humana",
+    "className": "Clérigo",
+    "affinity": "Luz",
+    "classGroup": "support",
+    "gear": "{'hat': None, 'weapon': ('2028.png', 'comp', 22, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-27, 33), 'shield_offset': (15, 38)}"
+  },
+  {
+    "id": "aldren",
+    "name": "Aldren",
+    "race": "Humano",
+    "className": "Paladín",
+    "affinity": "Luz",
+    "classGroup": "tank",
+    "gear": "{'helmet': ('441.png', 'comp', 1), 'weapon': ('2064.png', 'comp', 0, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 34), 'shield_offset': (14, 37), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "yenna",
+    "name": "Yenna",
+    "race": "Humana",
+    "className": "Bandido",
+    "affinity": "Luz",
+    "classGroup": "assassin",
+    "gear": "{'hat': None, 'weapon': ('2064.png', 'comp', 0, 'none'), 'shield': None, 'weapon_offset': (-26, 37), 'shield_offset': None}"
+  },
+  {
+    "id": "lucien",
+    "name": "Lucien",
+    "race": "Humano",
+    "className": "Sacerdote",
+    "affinity": "Luz",
+    "classGroup": "support",
+    "gear": "{'hat': None, 'weapon': ('2028.png', 'comp', 22, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-27, 33), 'shield_offset': (15, 38)}"
+  },
+  {
+    "id": "oran",
+    "name": "Oran",
+    "race": "Humano",
+    "className": "Ladrón",
+    "affinity": "Sombra",
+    "classGroup": "assassin",
+    "gear": "{'hat': ('433.png', 'comp', 12), 'weapon': ('2062.png', 'comp', 0, 'none'), 'shield': None, 'weapon_offset': (-26, 37), 'shield_offset': None}"
+  },
+  {
+    "id": "salk",
+    "name": "Salk",
+    "race": "Humano",
+    "className": "Bandido",
+    "affinity": "Sombra",
+    "classGroup": "assassin",
+    "gear": "{'hat': ('433.png', 'comp', 12), 'weapon': ('2062.png', 'comp', 0, 'none'), 'shield': None, 'weapon_offset': (-26, 37), 'shield_offset': None}"
+  },
+  {
+    "id": "nyx",
+    "name": "Nyx",
+    "race": "Elfa",
+    "className": "Asesina",
+    "affinity": "Sombra",
+    "classGroup": "fighter",
+    "gear": "{'helmet': None, 'weapon': ('2064.png', 'comp', 0, 'none'), 'shield': None, 'weapon_offset': (-31, 35), 'shield_offset': (14, 38), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "varrek",
+    "name": "Varrek",
+    "race": "Humano",
+    "className": "Caballero Oscuro",
+    "affinity": "Sombra",
+    "classGroup": "tank",
+    "gear": "{'helmet': ('441.png', 'comp', 1), 'weapon': ('2064.png', 'comp', 0, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 34), 'shield_offset': (14, 37), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "ignus",
+    "name": "Ignus",
+    "race": "Humano",
+    "className": "Mago",
+    "affinity": "Fuego",
+    "classGroup": "mage",
+    "gear": "{'hat': ('437.png', 'comp', 4), 'weapon': ('2063.png', 'comp', 29, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "ragnar",
+    "name": "Ragnar",
+    "race": "Humano",
+    "className": "Guerrero",
+    "affinity": "Fuego",
+    "classGroup": "fighter",
+    "gear": "{'helmet': None, 'weapon': ('2027.png', 'comp', 2, 'none'), 'shield': None, 'weapon_offset': (-31, 35), 'shield_offset': (14, 38), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "selka",
+    "name": "Selka",
+    "race": "Humana",
+    "className": "Hechicera",
+    "affinity": "Fuego",
+    "classGroup": "mage",
+    "gear": "{'hat': ('437.png', 'comp', 4), 'weapon': ('2063.png', 'comp', 29, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "brakka",
+    "name": "Brakka",
+    "race": "Orca",
+    "className": "Berserker",
+    "affinity": "Fuego",
+    "classGroup": "fighter",
+    "gear": "{'helmet': None, 'weapon': ('2027.png', 'comp', 2, 'none'), 'shield': None, 'weapon_offset': (-31, 35), 'shield_offset': (14, 38), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "eir",
+    "name": "Eir",
+    "race": "Humana",
+    "className": "Mago",
+    "affinity": "Hielo",
+    "classGroup": "mage",
+    "gear": "{'hat': None, 'weapon': ('2063.png', 'comp', 29, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "kael",
+    "name": "Kael",
+    "race": "Elfo",
+    "className": "Cazador",
+    "affinity": "Hielo",
+    "classGroup": "archer",
+    "gear": "{'hat': None, 'weapon': ('2046.png', 'comp', 23, 'none'), 'shield': None, 'weapon_offset': (-34, 31), 'shield_offset': None}"
+  },
+  {
+    "id": "freya",
+    "name": "Freya",
+    "race": "Humana",
+    "className": "Invocadora",
+    "affinity": "Hielo",
+    "classGroup": "mage",
+    "gear": "{'hat': None, 'weapon': ('2063.png', 'comp', 29, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "hrod",
+    "name": "Hrod",
+    "race": "Enano",
+    "className": "Guardián",
+    "affinity": "Hielo",
+    "classGroup": "tank",
+    "gear": "{'helmet': ('2302.png', 'cell', 0), 'weapon': ('2071.png', 'comp', 0, 'rotate90'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 34), 'shield_offset': (14, 37), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "durgan",
+    "name": "Durgan",
+    "race": "Enano",
+    "className": "Guerrero",
+    "affinity": "Tierra",
+    "classGroup": "fighter",
+    "gear": "{'helmet': ('2302.png', 'cell', 0), 'weapon': ('2064.png', 'comp', 0, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 35), 'shield_offset': (14, 38), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "brom",
+    "name": "Brom",
+    "race": "Humano",
+    "className": "Guardián",
+    "affinity": "Tierra",
+    "classGroup": "tank",
+    "gear": "{'helmet': ('2302.png', 'cell', 0), 'weapon': ('2064.png', 'comp', 0, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 34), 'shield_offset': (14, 37), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "tara",
+    "name": "Tara",
+    "race": "Humana",
+    "className": "Druida",
+    "affinity": "Tierra",
+    "classGroup": "support",
+    "gear": "{'hat': ('437.png', 'comp', 10), 'weapon': ('2018.png', 'comp', 22, 'none'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-27, 33), 'shield_offset': (15, 38)}"
+  },
+  {
+    "id": "gorn",
+    "name": "Gorn",
+    "race": "Enano",
+    "className": "Paladín",
+    "affinity": "Tierra",
+    "classGroup": "tank",
+    "gear": "{'helmet': ('2302.png', 'cell', 0), 'weapon': ('2071.png', 'comp', 0, 'rotate90'), 'shield': ('2304.png', 'comp', 0), 'weapon_offset': (-31, 34), 'shield_offset': (14, 37), 'helmet_kind': 'horn'}"
+  },
+  {
+    "id": "runa",
+    "name": "Runa",
+    "race": "Elfa",
+    "className": "Cazador",
+    "affinity": "Natura",
+    "classGroup": "archer",
+    "gear": "{'hat': None, 'weapon': ('2046.png', 'comp', 23, 'none'), 'shield': None, 'weapon_offset': (-34, 31), 'shield_offset': None}"
+  },
+  {
+    "id": "ariana",
+    "name": "Ariana",
+    "race": "Elfa",
+    "className": "Druida",
+    "affinity": "Natura",
+    "classGroup": "support",
+    "gear": "{'hat': ('437.png', 'comp', 10), 'weapon': ('2018.png', 'comp', 22, 'none'), 'shield': None, 'weapon_offset': (-27, 33), 'shield_offset': (15, 38)}"
+  },
+  {
+    "id": "lethar",
+    "name": "Lethar",
+    "race": "Elfo",
+    "className": "Explorador",
+    "affinity": "Natura",
+    "classGroup": "archer",
+    "gear": "{'hat': None, 'weapon': ('2046.png', 'comp', 23, 'none'), 'shield': None, 'weapon_offset': (-34, 31), 'shield_offset': None}"
+  },
+  {
+    "id": "myr",
+    "name": "Myr",
+    "race": "Humano",
+    "className": "Chamán",
+    "affinity": "Natura",
+    "classGroup": "support",
+    "gear": "{'hat': ('437.png', 'comp', 10), 'weapon': ('2018.png', 'comp', 22, 'none'), 'shield': None, 'weapon_offset': (-27, 33), 'shield_offset': (15, 38)}"
+  },
+  {
+    "id": "lyria",
+    "name": "Lyria",
+    "race": "Humana",
+    "className": "Mago",
+    "affinity": "Arcano",
+    "classGroup": "mage",
+    "gear": "{'hat': ('437.png', 'comp', 9), 'weapon': ('2028.png', 'comp', 22, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "zael",
+    "name": "Zael",
+    "race": "Humano",
+    "className": "Sabio",
+    "affinity": "Arcano",
+    "classGroup": "mage",
+    "gear": "{'hat': ('437.png', 'comp', 9), 'weapon': ('2028.png', 'comp', 22, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "celes",
+    "name": "Celes",
+    "race": "Elfa",
+    "className": "Hechicera",
+    "affinity": "Arcano",
+    "classGroup": "mage",
+    "gear": "{'hat': ('437.png', 'comp', 9), 'weapon': ('2028.png', 'comp', 22, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "mordain",
+    "name": "Mordain",
+    "race": "Humano",
+    "className": "Arcanista",
+    "affinity": "Arcano",
+    "classGroup": "mage",
+    "gear": "{'hat': ('437.png', 'comp', 9), 'weapon': ('2028.png', 'comp', 22, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "vexa",
+    "name": "Vexa",
+    "race": "Humana",
+    "className": "Alquimista",
+    "affinity": "Veneno",
+    "classGroup": "support",
+    "gear": "{'hat': ('437.png', 'comp', 13), 'weapon': ('2018.png', 'comp', 22, 'none'), 'shield': None, 'weapon_offset': (-27, 33), 'shield_offset': (15, 38)}"
+  },
+  {
+    "id": "skarn",
+    "name": "Skarn",
+    "race": "Humano",
+    "className": "Asesino",
+    "affinity": "Veneno",
+    "classGroup": "assassin",
+    "gear": "{'hat': None, 'weapon': ('2062.png', 'comp', 0, 'none'), 'shield': None, 'weapon_offset': (-26, 37), 'shield_offset': None}"
+  },
+  {
+    "id": "mirel",
+    "name": "Mirel",
+    "race": "Elfa",
+    "className": "Bruja",
+    "affinity": "Veneno",
+    "classGroup": "mage",
+    "gear": "{'hat': ('437.png', 'comp', 13), 'weapon': ('2063.png', 'comp', 29, 'none'), 'shield': None, 'weapon_offset': (-25, 33), 'shield_offset': None}"
+  },
+  {
+    "id": "drez",
+    "name": "Drez",
+    "race": "Humano",
+    "className": "Cazador",
+    "affinity": "Veneno",
+    "classGroup": "archer",
+    "gear": "{'hat': None, 'weapon': ('2046.png', 'comp', 23, 'none'), 'shield': None, 'weapon_offset': (-34, 31), 'shield_offset': None}"
+  }
+]
